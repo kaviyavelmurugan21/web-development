@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="record-bar">
+      <a href="../index.html" class="back-home">&larr; Back to Practical Record</a>
+      <span>Ex. No : 01 &middot; College Website Using Advanced HTML Tags</span>
+    </div>
+
+    <header>
+      <h1>Bharathiar University</h1>
+    </header>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#courses">Courses</a>
+      <a href="#apply">Apply</a>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h2>About Us</h2>
+        <article>
+          <p>
+            Welcome to Bharathiar University. We offer top-quality technical
+            education.
+          </p>
+        </article>
+        <figure>
+          <img
+            src="../src/assets/images/bharathiar_university_gate_1797523686531.jpg"
+            alt="College Campus"
+          />
+          <figcaption>Our Main Campus</figcaption>
+        </figure>
+      </section>
+
+      <section id="courses">
+        <h2>Courses Offered</h2>
+        <p>
+          Computer Science - Admissions:
+          <meter value="0.8" min="0" max="1">80%</meter>
+          <span>80%</span>
+        </p>
+        <p>
+          Mechanical - Admissions:
+          <meter value="0.5" min="0" max="1">50%</meter>
+          <span>50%</span>
+        </p>
+      </section>
+
+      <section id="apply">
+        <h2>Admission Inquiry</h2>
+        <form id="admissionForm">
+          <label for="studentName">Name:</label><br />
+          <input type="text" id="studentName" required /><br /><br />
+
+          <label for="courseInput">Select Course:</label><br />
+          <input
+            type="text"
+            id="courseInput"
+            list="dept-list"
+            placeholder="Choose Course"
+            required
+          />
+          <datalist id="dept-list">
+            <option value="CSE"></option>
+            <option value="ECE"></option>
+            <option value="EEE"></option>
+          </datalist>
+          <br /><br />
+
+          <button type="submit">Submit</button>
+          <p id="formMessage" class="form-message" hidden></p>
+        </form>
+      </section>
+
+      <section id="faq">
+        <h2>FAQ</h2>
+        <details open>
+          <summary>Is Hostel Available?</summary>
+          <p>Yes, separate hostels for boys and girls.</p>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 XYZ College | Contact: info@xyz.edu</p>
+    </footer>
+  </body>
+</html>

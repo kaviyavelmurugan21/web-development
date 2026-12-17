@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Source Code · Web Development Practical Record</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="viewer.css" />
+    <script src="viewer.js" defer></script>
+  </head>
+  <body>
+    <header class="viewer-topbar">
+      <div class="viewer-topbar-left">
+        <a href="index.html" class="back-btn">&larr; All Programs</a>
+        <div class="viewer-title-group">
+          <span id="exMeta" class="ex-meta">Ex. 01</span>
+          <h1 id="exTitle" class="ex-title">Loading program...</h1>
+        </div>
+      </div>
+
+      <div class="viewer-topbar-right">
+        <button type="button" id="copyBtn" class="copy-btn">Copy Code</button>
+      </div>
+    </header>
+
+    <nav class="ex-switcher" aria-label="Switch exercise">
+      <a href="viewer.html?ex=ex01" data-ex="ex01">Ex. 01</a>
+      <a href="viewer.html?ex=ex02" data-ex="ex02">Ex. 02</a>
+      <a href="viewer.html?ex=ex03" data-ex="ex03">Ex. 03</a>
+      <a href="viewer.html?ex=ex04" data-ex="ex04">Ex. 04</a>
+      <a href="viewer.html?ex=ex05" data-ex="ex05">Ex. 05</a>
+      <a href="viewer.html?ex=ex06" data-ex="ex06">Ex. 06</a>
+      <a href="viewer.html?ex=ex07" data-ex="ex07">Ex. 07</a>
+      <a href="viewer.html?ex=ex08" data-ex="ex08">Ex. 08</a>
+    </nav>
+
+    <main class="workspace">
+      <section class="code-panel" aria-label="Source Code">
+        <div class="panel-header">
+          <div id="fileTabs" class="file-tabs" role="tablist" aria-label="Program files"></div>
+          <button type="button" id="panelCopyBtn" class="copy-btn-secondary">
+            Copy Code
+          </button>
+        </div>
+
+        <div class="code-meta-bar">
+          <span id="activeFileName" class="active-file-name">index.html</span>
+          <span id="lineCount" class="line-count">0 lines</span>
+        </div>
+
+        <div class="code-scroll">
+          <pre class="code-pre"><code id="codeContent">Loading source code...</code></pre>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

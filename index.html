@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Development Practical Record</title>
+    <meta
+      name="description"
+      content="Collection of 8 college web development practical programs built with plain HTML, CSS, JavaScript, Framesets, XML, DTD, and XSL Transformation."
+    />
+    <meta property="og:title" content="Web Development Practical Record" />
+    <meta
+      property="og:description"
+      content="Collection of 8 college web development practical programs built with plain HTML, CSS, JavaScript, Framesets, XML, DTD, and XSL Transformation."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="index.html" class="brand">Web Lab Record</a>
+
+        <nav class="topnav" aria-label="Primary navigation">
+          <a href="#programs">Programs</a>
+          <a href="#structure">File Tree</a>
+          <a href="viewer.html?ex=ex01">Ex. 01</a>
+          <a href="viewer.html?ex=ex06">Ex. 06</a>
+        </nav>
+
+        <a href="viewer.html?ex=ex01" class="topbar-cta">Start Ex. 01</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <p class="hero-kicker">Practical Record · Exercises 01 to 08</p>
+        <h1 class="hero-title">Web Development Practical Programs</h1>
+        <p class="hero-subtitle">
+          Eight standalone browser-ready exercises built with plain HTML, CSS,
+          JavaScript, Framesets, XML, DTD validation, and XSL Transformation.
+        </p>
+
+        <div class="controls-bar" role="region" aria-label="Filter practical programs">
+          <div class="filter-tabs" role="tablist" aria-label="Category filter">
+            <button type="button" class="filter-btn active" data-filter="all">
+              All Programs
+            </button>
+            <button type="button" class="filter-btn" data-filter="html-css">
+              HTML &amp; CSS
+            </button>
+            <button type="button" class="filter-btn" data-filter="js-frames">
+              Frames &amp; JS
+            </button>
+            <button type="button" class="filter-btn" data-filter="xml-xslt">
+              XML &amp; XSLT
+            </button>
+          </div>
+
+          <div class="search-wrap">
+            <label for="searchInput" class="sr-only">Search exercises</label>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="Search exercise title, tag, or topic..."
+              autocomplete="off"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="programs" aria-labelledby="programs-heading">
+        <div class="section-head">
+          <h2 id="programs-heading">All 8 Practical Exercises</h2>
+          <span id="resultCount" class="result-count">8 of 8 shown</span>
+        </div>
+
+        <div class="program-grid" id="programGrid">
+          <article
+            class="program-card"
+            data-category="html-css"
+            data-search="01 college website advanced html tags semantic header nav meter datalist details bharathiar university"
+          >
+            <div class="card-meta">
+              <span>Ex. 01</span>
+              <span aria-hidden="true">·</span>
+              <span>30-08-2026</span>
+              <span aria-hidden="true">·</span>
+              <span>Semantic HTML5 &amp; CSS</span>
+            </div>
+            <h3>College Website Using Advanced HTML Tags</h3>
+            <p class="card-aim">
+              Designs a college portal for Bharathiar University using semantic
+              header, navigation, article, figure, meter, datalist, and details
+              elements.
+            </p>
+            <p class="card-files">ex01/index.html · style.css · script.js</p>
+            <div class="card-actions">
+              <a href="viewer.html?ex=ex01" class="open-btn">Open Program</a>
+            </div>
+          </article>
+
+          <article
+            class="program-card"
+            data-category="html-css"
+            data-search="02 countries world india usa uk japan australia taj mahal statue of liberty hyperlinks hot text"
+          >
+            <div class="card-meta">
+              <span>Ex. 02</span>
+              <span aria-hidden="true">·</span>
+              <span>30-08-2026</span>
+              <span aria-hidden="true">·</span>
+              <span>Multi-Page HTML &amp; CSS</span>
+            </div>
+            <h3>Countries of the World Hyperlink Pages</h3>
+            <p class="card-aim">
+              Displays country names as styled hyperlinks connecting world.html
+              to individual landmark pages for India, USA, UK, Japan, and
+              Australia.
+            </p>
+            <p class="card-files">ex02/world.html · india.html · usa.html · style.css</p>
+            <div class="card-actions">
+              <a href="viewer.html?ex=ex02" class="open-btn">Open Program</a>
+            </div>
+          </article>
+
+          <article
+            class="program-card"
+            data-category="html-css"
+            data-search="03 bullet number unordered ordered list student details table format hover"
+          >
+            <div class="card-meta">
+              <span>Ex. 03</span>
+              <span aria-hidden="true">·</span>
+              <span>30-08-2026</span>
+              <span aria-hidden="true">·</span>
+              <span>Lists &amp; Tables</span>
+            </div>
+            <h3>HTML Lists and Tabular Student Data</h3>
+            <p class="card-aim">
+              Presents unordered and ordered lists alongside a styled student
+              marks table featuring alternating rows and interactive hover states.
+            </p>
+            <p class="card-files">ex03/index.html · style.css</p>
+            <div class="card-actions">
+              <a href="viewer.html?ex=ex03" class="open-btn">Open Program</a>
+            </div>
+          </article>
+
+          <article
+            class="program-card"
+            data-category="js-frames"
+            data-search="04 web pages frames framesets city care hospital doctors appointment services"
+          >
+            <div class="card-meta">
+              <span>Ex. 04</span>
+              <span aria-hidden="true">·</span>
+              <span>05-09-2026</span>
+              <span aria-hidden="true">·</span>
+              <span>Frameset &amp; Dynamic Content</span>
+            </div>
+            <h3>Web Pages Using Frames and Frame Sets</h3>
+            <p class="card-aim">
+              Builds the City Care Hospital portal using header, menu, and
+              content frames with dynamic navigation across Doctors, Services,
+              and Appointments.
+            </p>
+            <p class="card-files">
+              ex04/index.html · header.html · menu.html · content.html · style.css · script.js
+            </p>
+            <div class="card-actions">
+              <a href="viewer.html?ex=ex04" class="open-btn">Open Program</a>
+            </div>
+          </article>
+
+          <article
+            class="program-card"
+            data-category="html-css"
+            data-search="05 bio data resume personal details career objective educational qualification technical skills strengths contact"
+          >
+            <div class="card-meta">
+              <span>Ex. 05</span>
+              <span aria-hidden="true">·</span>
+              <span>05-09-2026</span>
+              <span aria-hidden="true">·</span>
+              <span>Structured Document</span>
+            </div>
+            <h3>Bio Data Using HTML</h3>
+            <p class="card-aim">
+              Formats a complete personal Bio-Data sheet with personal details,
+              career objective, education table, skills list, strengths, and
+              contact tables.
+            </p>
+            <p class="card-files">ex05/index.html · style.css</p>
+            <div class="card-actions">
+              <a href="viewer.html?ex=ex05" class="open-btn">Open Program</a>
+            </div>
+          </article>
+
+          <article
+            class="program-card"
+            data-category="js-frames"
+            data-search="06 registration form inter-collegiate function javascript validation email phone modal dialog"
+          >
+            <div class="card-meta">
+              <span>Ex. 06</span>
+              <span aria-hidden="true">·</span>
+              <span>05-09-2026</span>
+              <span aria-hidden="true">·</span>
+              <span>Form Validation JS</span>
+            </div>
+            <h3>Inter-Collegiate Registration Form</h3>
+            <p class="card-aim">
+              Implements an event registration form with JavaScript validation
+              for name, college, email format, 10-digit phone number, event, and
+              confirmation modal.
+            </p>
+            <p class="card-files">ex06/index.html · style.css · script.js</p>
+            <div class="card-actions">
+              <a href="viewer.html?ex=ex06" class="open-btn">Open Program</a>
+            </div>
+          </article>
+
+          <article
+            class="program-card"
+            data-category="xml-xslt"
+            data-search="07 customer details xml xsl transformation dtd validation domparser xsltprocessor"
+          >
+            <div class="card-meta">
+              <span>Ex. 07</span>
+              <span aria-hidden="true">·</span>
+              <span>06-09-2026</span>
+              <span aria-hidden="true">·</span>
+              <span>XML · DTD · XSLT</span>
+            </div>
+            <h3>Customer Details Using XML with XSL Transformation</h3>
+            <p class="card-aim">
+              Parses customer XML data, validates required elements against an
+              internal DTD structure, and transforms records into an HTML table
+              via XSLTProcessor.
+            </p>
+            <p class="card-files">ex07/index.html · style.css · script.js</p>
+            <div class="card-actions">
+              <a href="viewer.html?ex=ex07" class="open-btn">Open Program</a>
+            </div>
+          </article>
+
+          <article
+            class="program-card"
+            data-category="xml-xslt"
+            data-search="08 student details html format xml dom parser insertrow insertcell"
+          >
+            <div class="card-meta">
+              <span>Ex. 08</span>
+              <span aria-hidden="true">·</span>
+              <span>06-09-2026</span>
+              <span aria-hidden="true">·</span>
+              <span>XML DOM Parser</span>
+            </div>
+            <h3>Student Details in HTML Format</h3>
+            <p class="card-aim">
+              Extracts student nodes from an XML string using JavaScript
+              DOMParser and dynamically populates table rows using insertRow and
+              insertCell.
+            </p>
+            <p class="card-files">ex08/index.html · style.css · script.js</p>
+            <div class="card-actions">
+              <a href="viewer.html?ex=ex08" class="open-btn">Open Program</a>
+            </div>
+          </article>
+        </div>
+
+        <p id="emptyState" class="empty-state" hidden>
+          No practical programs match your search. Clear the filter or search
+          term to view all 8 exercises.
+        </p>
+      </section>
+
+      <section id="structure" class="structure-section">
+        <div class="section-head">
+          <h2>Static Project Organization</h2>
+          <span class="result-count">Separate HTML, CSS &amp; JS files</span>
+        </div>
+        <div class="structure-grid">
+          <div class="structure-item">
+            <h3>Root Entry</h3>
+            <p>
+              <code>index.html</code>, <code>style.css</code>, and
+              <code>script.js</code> serve as the static landing directory for
+              all 8 programs.
+            </p>
+          </div>
+          <div class="structure-item">
+            <h3>Modular Exercises</h3>
+            <p>
+              Each exercise resides in <code>ex01/</code> through
+              <code>ex08/</code> with dedicated HTML, CSS, and JavaScript
+              files.
+            </p>
+          </div>
+          <div class="structure-item">
+            <h3>Multi-Page Support</h3>
+            <p>
+              Exercise 02 separates <code>world.html</code>,
+              <code>india.html</code>, <code>usa.html</code>, and sibling pages;
+              Exercise 04 separates <code>header.html</code>,
+              <code>menu.html</code>, and <code>content.html</code>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>Web Development Practical Record · Plain HTML, CSS &amp; JavaScript</p>
+        <p><a href="#programs">Back to Top</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
